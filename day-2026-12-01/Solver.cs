@@ -2,22 +2,20 @@ namespace day_2026_12_01;
 
 public static class Solver
 {
-    public static object Part1(Data data)
-    {
-        var frequencies = new SortedDictionary<int, int>();
-        
-        foreach (var id in data.IDs)
-            frequencies[id] = frequencies.GetValueOrDefault(id) + 1;
-        
-        return frequencies
-            .OrderByDescending(kvp => kvp.Value)
-            .Take(3)
-            .Select(kvp => kvp.Key)
-            .Aggregate((a, b) => a * b);
-    }
+    public static object Part1(Data data) => Solve(data, true);
+    public static object Part2(Data data) => Solve(data, false);
 
-    public static object Part2(Data data)
+    private static int Solve(Data data, bool descending)
     {
-        return null!;
+        var frequencies = data.IDs.CountBy(id => id);
+        
+        var sorted = descending
+            ? frequencies.OrderByDescending(grp => grp.Value)
+            : frequencies.OrderBy(grp => grp.Value);
+
+        return sorted
+            .Take(3)
+            .Select(grp => grp.Key)
+            .Aggregate((a, b) => a * b);
     }
 }
