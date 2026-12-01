@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="day-2026-12-01.app/day-2026-12-01.app.csproj" />
+  <Project Path="day-2026-12-01.tests/day-2026-12-01.tests.csproj" />
+  <Project Path="day-2026-12-01/day-2026-12-01.csproj" />
   <Project Path="solutions.tests/solutions.tests.csproj" />
   <Project Path="utils/utils.csproj" />
 </Solution>

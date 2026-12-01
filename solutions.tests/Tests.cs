@@ -8,7 +8,7 @@ public class Tests
     {
         get
         {
-            yield break;
+            yield return new TestCaseData(new day_2026_12_01.app.Solution(), null, null);
         }
     }
 
