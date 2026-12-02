@@ -5,6 +5,9 @@ public class ParserTests
     [Test]
     public void Parser_Works_Correctly()
     {
-        Assert.That(Parser.Parse(""), Is.Not.Null);
+        const string input = "obbvbroygbvroygbvr";
+        Assert.That(
+            string.Concat(Parser.Parse(input).Colors.Select(c => c.ToChar())),
+            Is.EqualTo(input));
     }
 }
