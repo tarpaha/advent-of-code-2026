@@ -9,7 +9,7 @@ public class Tests
         get
         {
             yield return new TestCaseData(new day_2026_12_01.app.Solution(), 558775350, 85599756);
-            yield return new TestCaseData(new day_2026_12_02.app.Solution(), null, null);
+            yield return new TestCaseData(new day_2026_12_02.app.Solution(), 3544, null);
         }
     }
 
