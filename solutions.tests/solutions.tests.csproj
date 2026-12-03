@@ -23,6 +23,7 @@
     <ProjectReference Include="..\utils\utils.csproj" />
     <ProjectReference Include="..\day-2026-12-01.app\day-2026-12-01.app.csproj" />
     <ProjectReference Include="..\day-2026-12-02.app\day-2026-12-02.app.csproj" />
+    <ProjectReference Include="..\day-2026-12-03.app\day-2026-12-03.app.csproj" />
   </ItemGroup>
 
 </Project>
