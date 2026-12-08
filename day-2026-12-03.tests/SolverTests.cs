@@ -82,9 +82,76 @@ public class SolverTests
         Assert.That(Solver.Part1(Parser.Parse(input)), Is.EqualTo(count));
     }
     
-    [Test]
-    public void Part2()
+    [TestCase("""
+              #...#
+              .....
+              .....
+              .....
+              #...#
+              """, 1),
+    TestCase("""
+              .#...
+              ....#
+              .....
+              #....
+              ...#.
+              """, 1),
+    TestCase("""
+             ..#..
+             .....
+             #...#
+             .....
+             ..#..
+             """, 1),
+    TestCase("""
+             ....#..
+             .......
+             #......
+             .......
+             ......#
+             .......
+             ..#....
+             """, 1),
+
+    TestCase("""
+             #..#..#
+             .......
+             .......
+             #..#..#
+             .......
+             .......
+             #..#..#
+             """, 6),
+    TestCase("""
+             ..#....
+             ....#..
+             .#....#
+             ...#...
+             #....#.
+             ..#....
+             ....#..
+             """, 6),
+
+    TestCase("""
+             #.###
+             .##.#
+             ##.##
+             .#.#.
+             .##.#
+             """, 5),
+
+    TestCase("""
+             #######
+             #######
+             #######
+             #######
+             #######
+             #######
+             #######
+             """, 196)
+    ]
+    public void Part2(string input, int count)
     {
-        Assert.Pass();//Assert.That(Solver.Part2(Parser.Parse(Input)), Is.Null);
+        Assert.That(Solver.Part2(Parser.Parse(input)), Is.EqualTo(count));
     }
 }
