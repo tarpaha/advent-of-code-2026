@@ -12,7 +12,7 @@ public class Tests
             yield return new TestCaseData(new day_2026_12_02.app.Solution(), 3544, 5683);
             yield return new TestCaseData(new day_2026_12_03.app.Solution(), 292, 1021);
             yield return new TestCaseData(new day_2026_12_04.app.Solution(), 8052, 1984);
-            yield return new TestCaseData(new day_2026_12_05.app.Solution(), null, null);
+            yield return new TestCaseData(new day_2026_12_05.app.Solution(), 26346, null);
         }
     }
 

@@ -4,11 +4,40 @@ public static class Solver
 {
     public static object Part1(Data data)
     {
-        return null!;
+        return SolveWithPressCount(data.Buttons, 3);
     }
 
     public static object Part2(Data data)
     {
         return null!;
+    }
+    
+    private static int SolveWithPressCount(IButton[] buttons, int pressCount)
+    {
+        var checkedNumbers = new HashSet<int>();
+
+        var numbersToCheck = new List<int>();
+        numbersToCheck.Add(0);
+
+        for (var i = 0; i < pressCount; i++)
+        {
+            var newNumberToCheck = new List<int>();
+            foreach (var numberToCheck in numbersToCheck)
+            {
+                checkedNumbers.Add(numberToCheck);
+                foreach (var button in buttons)
+                {
+                    var newNumber = button.Press(numberToCheck);
+                    if (!checkedNumbers.Contains(newNumber))
+                        newNumberToCheck.Add(newNumber);
+                }
+            }
+            numbersToCheck = newNumberToCheck;
+        }
+
+        foreach (var number in numbersToCheck)
+            checkedNumbers.Add(number);
+        
+        return checkedNumbers.Sum();
     }
 }
