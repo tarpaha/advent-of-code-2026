@@ -4,17 +4,12 @@ public static class Solver
 {
     public static object Part1(Data data)
     {
-        var count = 0;
-        foreach (var barcode in data.Barcodes)
-        {
-            count += GetInstructionsCount(barcode);
-        }
-        return count;
+        return data.Barcodes.Sum(GetInstructionsCount);
     }
 
     public static object Part2(Data data)
     {
-        return null!;
+        return GetInstructionsCount(string.Concat(data.Barcodes));
     }
 
     private static int GetInstructionsCount(string barcode)

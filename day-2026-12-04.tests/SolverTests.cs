@@ -2,8 +2,6 @@ namespace day_2026_12_04.tests;
 
 public class SolverTests
 {
-    private const string Input = @"";
-
     [TestCase("rgbrgbrgbr", 3)]
     [TestCase("?rv", 2)]
     [TestCase("o??v???y", 5)]
@@ -15,9 +13,24 @@ public class SolverTests
         Assert.That(Solver.Part1(Parser.Parse(input)), Is.EqualTo(expected));
     }
     
-    [Test]
-    public void Part2()
+    [TestCase("""
+              rro??
+              ?g
+              ?g???
+              ??r?????
+              ??g?
+              ??
+              yy?v?o
+              ???v
+              b?g??
+              ?y??v?or
+              ????r?o
+              ??
+              ?????
+              ?r??v?r
+              """, 16)]
+    public void Part2(string input, int expected)
     {
-        Assert.That(Solver.Part2(Parser.Parse(Input)), Is.Null);
+        Assert.That(Solver.Part2(Parser.Parse(input)), Is.EqualTo(expected));
     }
 }
