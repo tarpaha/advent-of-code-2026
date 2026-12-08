@@ -4,6 +4,6 @@ public static class Parser
 {
     public static Data Parse(string input)
     {
-        return new Data();
+        return new Data(input.Split(Environment.NewLine,  StringSplitOptions.RemoveEmptyEntries));
     }
 }
