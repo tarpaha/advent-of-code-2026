@@ -13,7 +13,7 @@ public class SolverTests
     [Test]
     public void Part2()
     {
-        Assert.That(Solver.Part2(Parser.Parse(Input)), Is.Null);
+        Assert.That(Solver.Part2(Parser.Parse(Input)), Is.EqualTo(35332647));
     }
 
     [TestCase(0, "[1]", 1)]
